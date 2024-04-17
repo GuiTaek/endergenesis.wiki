@@ -9,4 +9,4 @@ In the wastes, you find very rarely a warped huge mushroom.
 # enderworld forest
 You find the warped huge mushroom more commonly. Inside of enderworld forests are often the enderworld foggy forests found.
 # enderworld foggy forest
-You are blind inside this biome but pocket dimension portals spawn extremely frequently. Use this method if you're limited in render distance.
+You are blind inside this biome but pocket dimension portals spawn extremely frequently. Use this method if you're limited in render distance. While creative or spectating, you are immune to this effect.
