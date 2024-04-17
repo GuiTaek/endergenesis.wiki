@@ -8,6 +8,6 @@ Everything available in this mod is available through a long use of 2 seconds. T
 Following features use the long use:
 - infusing of a Block of Gold
 - infusing of a Glowstone
-- teleporting through an Enderworld Portal
+- teleporting through an [Enderworld Portal](/GuiTaek/endergenesis/wiki/Enderworld-Portal)
 - teleporting through an One Way Portal
 - teleporting through a Pocket Dimension Portal
