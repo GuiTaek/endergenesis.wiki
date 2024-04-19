@@ -5,6 +5,7 @@ Everything available in this mod is available through a long use of 2 seconds. T
 - minecarts (only that one, that you sit in)
 - chest boats (planned)
 - camels (planned)
+
 Following features use the long use:
 - infusing of a Block of Gold
 - infusing of a Glowstone
