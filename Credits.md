@@ -1,2 +1,3 @@
 - The enderworld portal chooser screen from the nether: the authors of [Requiem](https://github.com/Ladysnake/Requiem)
 - The sound from 0.0.3 and upwards is the reversed sound from Laser FX #1 by danlucaz -- https://freesound.org/s/500282/ -- License: Creative Commons 0
+- Inspiration of the mod from the [filcher origin](https://www.youtube.com/watch?v=0flIulWDxbo) and original plan was, to implement an origin (however, that never happened)
