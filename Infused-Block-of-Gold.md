@@ -1,1 +1,2 @@
+![2024-07-16_19 38 15](https://github.com/user-attachments/assets/56a0b819-f99c-4da6-a024-20772ffcd15f)
 To get an Infused Block of Gold, long use a placed Block of Gold. Can be mined with an Iron Pickaxe or above and drops itself or nothing, depending on the tool. Is used in the creation of an [Enderworld Portal](/GuiTaek/endergenesis/wiki/Enderworld-Portal).
