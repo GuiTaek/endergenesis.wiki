@@ -1,3 +1,5 @@
+![2024-07-16_19 36 25](https://github.com/user-attachments/assets/1e51897d-54fb-4162-a219-9e543bb5f976)
+Left an unactivated enderworld portal, consisting of one infused glowstone block at the bottom and two infused block of gold on top. In the middle an activated portal, activated by long using (you will see particles if it's working) one of the blocks. Right you see a burried enderworld portal, how you would usually find one.
 # Creation
 Spawns naturally in the overworld and since 1.2.0 only in wooded biomes, very often in the dark forest, but can be created and used in the overworld, the enderworld, the nether, the end and the pocket dimension and has everywhere a different functionality. When spawned naturally, it have to be used to generate a portal on the other side. To create, place two Infused Block of Gold on top of an Infused Glowstone. Activate by a long use. If in the overworld or the enderworld, be sure to have blocks spare for the portal on the other side e.g. 1 glowstone block and 2 gold blocks and some end stones for a platform. The following materials will be used:
 - glowstone
