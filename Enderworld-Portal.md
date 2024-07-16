@@ -18,7 +18,7 @@ Leads to the overworld. One block in the overworld equals one chunk in the ender
 # overworld
 Leads to the enderworld. One Chunk in the enderworld equals one block in the overworld
 # nether
-You can use this to quickly travel in the nether between enderworld portals you remember. To remember a portal, just long use it. You can rename or forget a portal be first using it and then choosing the portal you clicked on. Teleporting costs one enderpearl.
+You can use this to quickly travel in the nether between enderworld portals you remember. To remember a portal, just [long use](Long-Use) it. You can rename or forget a portal be first using it and then choosing the portal you clicked on. Teleporting costs one enderpearl.
 # end
 The portal will lead to the spawn in the enderworld. Planned to be impossible while in enderdragon fight mode.
 # pocket dimension
