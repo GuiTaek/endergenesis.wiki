@@ -1,5 +1,5 @@
 # Creation
-Spawns naturally in the overworld, but can be created and used in the overworld, the enderworld, the nether, the end and the pocket dimension and has everywhere a different functionality. When spawned naturally, it have to be used to generate a portal on the other side. To create, place two Infused Block of Gold on top of an Infused Glowstone. Activate by a long use. If in the overworld or the enderworld, be sure to have blocks spare for the portal on the other side e.g. 1 glowstone block and 2 gold blocks and some end stones for a platform. The following materials will be used:
+Spawns naturally in the overworld and since 1.2.0 only in wooded biomes, very often in the dark forest, but can be created and used in the overworld, the enderworld, the nether, the end and the pocket dimension and has everywhere a different functionality. When spawned naturally, it have to be used to generate a portal on the other side. To create, place two Infused Block of Gold on top of an Infused Glowstone. Activate by a long use. If in the overworld or the enderworld, be sure to have blocks spare for the portal on the other side e.g. 1 glowstone block and 2 gold blocks and some end stones for a platform. The following materials will be used:
 - glowstone
 - infused glowstone
 - gold block
