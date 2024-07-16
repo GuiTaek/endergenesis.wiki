@@ -1,2 +1,2 @@
 ![2024-07-16_19 38 08](https://github.com/user-attachments/assets/16521e59-f846-4d83-8a95-7008a571667d)
-Long use a placed Glowstone to convert it into an Infused Glowstone. Infused Glowstone drops 0-1 Glowstone Dust + 0-1 Glowstone Dust per level of Looting up to a maximum of 4. Can be Silk Touched. Used in the creation of an [Enderworld Portal](/GuiTaek/endergenesis/wiki/Enderworld-Portal).
+[Long use](Long-Use) a placed Glowstone to convert it into an Infused Glowstone. Infused Glowstone drops 0-1 Glowstone Dust + 0-1 Glowstone Dust per level of Looting up to a maximum of 4. Can be Silk Touched. Used in the creation of an [Enderworld Portal](/GuiTaek/endergenesis/wiki/Enderworld-Portal).
